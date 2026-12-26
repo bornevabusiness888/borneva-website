@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Borneva Coconut Exporter</title>
+<link rel="icon" type="image/png" href="images/logo-mark.png">
+<meta name="description" content="Indonesian coconut exporter in Pontianak, West Kalimantan: coconut shell charcoal, coconut shell, coconut oil, young coconut, desiccated coconut, briquettes and cocopeat.">
+<meta name="claude:search" content="Borneva B2B coconut export website. Browse coconut products and specifications, switch English or Indonesian, and prepare a quotation request. Green and white corporate landing page.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet"><style>
+/* green bands alternating with white; one interactive coconut map */
+:root{--deep:#103f27;--green:#175a35;--leaf:#8fd19e;--mint:#eef7f0;--white:#fff;--ink:#14261d;--mut:#52685c;--line:#d5e6da;--gold:#d4ab3f;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--white);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif}
+h1,h2,h3,.logo{font-family:"Plus Jakarta Sans",system-ui,sans-serif;line-height:1.18;margin:0 0 .5em;text-wrap:balance}
+h1{font-size:clamp(2.1rem,5.4vw,3.7rem);font-weight:800;letter-spacing:-.02em}h2{font-size:clamp(1.6rem,3.4vw,2.3rem)}h3{font-size:1.1rem}p{margin:0 0 1em}
+.wrap{max-width:1140px;margin:auto;padding-inline:max(18px,env(safe-area-inset-left,0px))}
+section{padding-block:76px}.lead{color:var(--mut);max-width:62ch;margin-bottom:36px}.mut{color:var(--mut)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--white);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:20px;min-height:68px;flex-wrap:wrap;padding-block:8px}
+.logo{font-size:1.45rem;font-weight:800;color:var(--deep);margin:0 auto 0 0}.logo b{color:var(--green)}
+nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:var(--ink);text-decoration:none;font-size:.92rem;font-weight:500}nav a:hover{color:var(--green)}
+.btn{display:inline-block;border:2px solid transparent;border-radius:6px;padding:10px 18px;font:600 .92rem Inter,sans-serif;cursor:pointer;text-decoration:none;background:none;color:inherit}
+.gold{background:var(--gold);color:#2b2106}.solid{background:var(--green);color:#fff}.line{border-color:currentColor;color:var(--green)}
+.btn:hover{filter:brightness(1.07)}:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+#lang{color:var(--green);border-color:var(--line);padding:6px 12px}
+.hero{background:radial-gradient(circle at 85% 20%,#1f6e48 0,var(--deep) 60%);color:#fff;padding-block:72px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}.hero p{color:#d6ebdd;font-size:1.08rem;max-width:54ch}
+.coord{color:var(--leaf);font-weight:600;font-size:.85rem}.hero .line{color:#fff}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.nut{width:100%;max-width:420px;margin:auto;display:block}.nut [data-part]{cursor:pointer;transition:opacity .2s}.nut [data-part]:hover{opacity:.82}
+#partinfo{background:#fff;color:var(--ink);border-radius:8px;padding:14px 18px;margin-top:14px}#partinfo p{color:var(--mut);font-size:.92rem;margin:0 0 6px}#partinfo a{color:var(--green);font-weight:600}
+.parts{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px;justify-content:center}.parts button{font:500 .82rem Inter,sans-serif;padding:6px 12px;border-radius:99px;border:1px solid var(--leaf);background:none;color:#fff;cursor:pointer}.parts button[aria-pressed=true]{background:var(--leaf);color:var(--deep)}
+.stats{background:var(--mint);border-bottom:1px solid var(--line)}.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding-block:28px}
+.stats b{display:block;font:800 1.6rem "Plus Jakarta Sans",sans-serif;color:var(--green)}.stats span{font-size:.88rem;color:var(--mut)}
+.grid4,.grid3{display:grid;gap:28px;grid-template-columns:repeat(4,1fr)}.grid3{grid-template-columns:repeat(3,1fr)}
+.grid4>div,.grid3>div{border-top:3px solid var(--green);padding-top:16px}
+.tint{background:var(--mint)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}.filters button[aria-pressed=true]{background:var(--green);color:#fff}
+.prods{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px}
+.prod{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px;display:flex;flex-direction:column;min-width:0}
+.phead h3{margin-bottom:4px}.hs{font-size:.8rem;font-weight:600;color:var(--green)}.prod p{margin:8px 0;font-size:.92rem}
+table{width:100%;border-collapse:collapse;font-size:.88rem;margin-bottom:18px}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:8px 0}th{color:var(--mut);font-weight:500;width:36%;padding-right:10px}
+.prod .row{margin-top:auto}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;counter-reset:s}.steps>div{counter-increment:s}.steps>div:before{content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--green);color:#fff;font-weight:700;margin-bottom:12px}
+.dark{background:var(--deep);color:#fff}.dark .lead,.dark p{color:#cfe5d7}.dark .grid3>div{border-color:var(--leaf)}
+.news h3{font-size:.85rem;color:var(--green)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px}label{font-size:.85rem;font-weight:600;display:grid;gap:5px;min-width:0}.full{grid-column:1/-1}
+input,select,textarea{font:400 16px Inter,sans-serif;padding:11px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink);width:100%}
+#out{margin-top:24px;background:#fff;border:2px solid var(--green);border-radius:8px;padding:18px}#out pre{white-space:pre-wrap;font:14px/1.6 Inter,sans-serif;user-select:all}
+footer{background:var(--deep);color:#cfe5d7;padding-block:40px;font-size:.92rem}
+.float{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;box-shadow:0 6px 20px #0004;background:#1f8f4e;color:#fff;border-radius:99px}
+.ph{margin:0 0 14px;aspect-ratio:4/3;border-radius:8px;background:var(--mint);position:relative;overflow:hidden;display:grid;place-items:center;color:var(--mut);font-size:.85rem}.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.gal img{width:100%;height:100%;aspect-ratio:3/4;object-fit:cover;border-radius:8px;display:block}
+@media(max-width:600px){.gal{grid-template-columns:1fr}}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;letter-spacing:.04em;line-height:1}.logo img{width:48px}.logo small{display:block;font:600 .6rem Inter,sans-serif;color:#8a6b14;letter-spacing:.08em;text-transform:uppercase;margin-top:5px}
+.hero{position:relative;background:var(--deep);padding:0;overflow:hidden}.hero .banner{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:right bottom}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#082416f2 0,#082416cc 36%,#08241600 62%)}
+.hero .wrap{position:relative;z-index:1;display:block;padding-block:88px;min-height:600px}.hero .wrap>div{max-width:520px}.hero h1{font-size:clamp(2rem,4.2vw,3.2rem)}
+.map .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.map .nut{max-width:340px}.map .parts{justify-content:flex-start}.map .parts button{color:var(--green);border-color:var(--green)}.map .parts button[aria-pressed=true]{background:var(--green);color:#fff}.map #partinfo{border:1px solid var(--line)}
+.flogo{width:150px;background:#fff;border-radius:10px;padding:14px;margin-bottom:18px;display:block}
+@media(max-width:900px){.hero:after{display:none}.hero .banner{position:static;display:block;height:auto;aspect-ratio:16/10}.hero .wrap{min-height:0;padding-block:36px}.map .wrap{grid-template-columns:1fr}.hero .wrap{grid-template-columns:1fr}.grid4,.stats .wrap{grid-template-columns:1fr 1fr}.grid3,.steps{grid-template-columns:1fr}nav{order:5;width:100%;gap:14px}header{position:static}}
+@media(max-width:520px){.grid4,form{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body><header><div class="wrap"><a class="logo" href="#top"><img src="images/logo-mark.png" alt=""><span>BORNEVA<small>Borneo Agro Export</small></span></a><nav><a href="#products" data-id="Produk">Products</a><a href="#about" data-id="Tentang">About</a><a href="#quality" data-id="Mutu">Quality</a><a href="#logistics" data-id="Ekspor">Export</a><a href="#insights" data-id="Berita">Insights</a><a href="#rfq" data-id="Kontak">Contact</a></nav>
+<button class="btn" id="lang" aria-label="Switch language">ID</button><a class="btn gold" href="#rfq" data-id="Minta Penawaran">Request a Quote</a></div></header>
+<main>
+<div class="hero" id="top"><img class="banner" src="images/banner.jpg" alt="Coconuts, coconut oil, desiccated coconut and shell charcoal cubes on a wooden table"><div class="wrap"><div>
+<p class="coord">Pontianak, West Kalimantan · 0° Equator · 109°20′ E</p>
+<h1  data-id="Produk turunan kelapa premium Indonesia, langsung dari Borneo.">Premium Indonesian coconut derivatives, sourced directly from Borneo.</h1>
+<p  data-id="Eksportir agrikultur B2B di Pontianak, memasok produk kelapa mutu ekspor untuk industri makanan, kosmetik, dan manufaktur.">A B2B agricultural exporter in Pontianak, delivering export-grade coconut products to food, cosmetic and industrial manufacturers.</p>
+<div class="row"><a class="btn gold" href="#rfq" data-id="Minta Penawaran">Request a Quote</a><button class="btn line" data-rfq="" data-kind="Product catalogue" data-id="Minta Katalog">Request the catalogue</button></div></div>
+</div></div>
+<div class="stats"><div class="wrap">
+<div><b>2 × 20ft</b><span  data-id="Kapasitas pasok per bulan">Monthly supply capacity</span></div>
+<div><b>100%</b><span  data-id="Tertelusur ke petani Kalimantan Barat">Traceable to West Kalimantan farmers</span></div>
+<div><b>2 ports</b><span  data-id="Akses Dwikora dan Kijing">Dwikora and Kijing access</span></div>
+<div><b>COA</b><span  data-id="Uji lab, dengan MSDS dan phytosanitary">Lab tested, with MSDS and phytosanitary</span></div></div></div>
+<section><div class="wrap"><h2  data-id="Dari pasokan kami">From our supply</h2><div class="gal"><img src="images/arang-lapangan.jpg" alt="Shell charcoal beside drum kilns in a coconut grove" loading="lazy"><img src="images/arang-tangan.jpg" alt="Shell charcoal checked by hand" loading="lazy"><img src="images/arang-karung.jpg" alt="Shell charcoal packed in a sack" loading="lazy"></div></div></section>
+<section class="map"><div class="wrap"><div><h2  data-id="Satu kelapa, banyak produk">One coconut, many products</h2><p class="lead" data-id="Pilih bagian kelapa untuk melihat produk turunannya.">Choose a part of the coconut to see what it becomes.</p><div class="parts" id="parts"></div><div id="partinfo" aria-live="polite"></div></div><div><svg class="nut" viewBox="0 0 320 320" role="img" aria-label="Coconut cross section: husk, shell, meat, water">
+<circle data-part="husk" cx="160" cy="160" r="150" fill="#8a6a43"/><circle cx="160" cy="160" r="134" fill="none" stroke="#c9a875" stroke-width="16" stroke-dasharray="3 7" pointer-events="none"/>
+<circle data-part="shell" cx="160" cy="160" r="112" fill="#4a2f1d"/><circle data-part="meat" cx="160" cy="160" r="92" fill="#fffdf6"/><circle data-part="water" cx="160" cy="160" r="54" fill="#cfeadb"/></svg></div></div></section>
+<section id="products" class="tint"><div class="wrap"><h2  data-id="Produk kelapa kami">Our coconut products</h2><p class=lead data-id="Spesifikasi ringkas untuk tim pengadaan Anda. Nilai akhir dikonfirmasi melalui COA.">Specifications your procurement team can check at a glance. Final values are confirmed by COA.</p><div class="filters"><button class="btn line" data-f="all" aria-pressed="true" data-id="Semua">All</button><button class="btn line" data-f="food" aria-pressed="false" data-id="Pangan">Food grade</button><button class="btn line" data-f="ind" aria-pressed="false" data-id="Industri">Industrial</button><button class="btn line" data-f="hort" aria-pressed="false" data-id="Hortikultura">Horticulture</button></div><div class="prods"><article class="prod" id="p-ch" data-cat="ind" data-name="Coconut Shell Charcoal">
+<figure class="ph"><span  data-id="Foto menyusul">Photo coming soon</span><img src="images/arang.jpg" alt="Coconut Shell Charcoal" loading="lazy" onerror="this.remove()"></figure>
+<div class="phead"><h3>Coconut Shell Charcoal</h3><span class="hs">HS 4402.20</span></div>
+<p class="mut" data-id="Produsen briket dan karbon aktif">Briquette and activated carbon makers</p>
+<table><tr><th>Material</th><td>Coconut shell</td></tr><tr><th>Form</th><td>Broken pieces</td></tr><tr><th>Moisture, ash, fixed carbon</th><td>Confirmed per lot by COA</td></tr><tr><th><span  data-id="Kemasan">Packing</span></th><td>Sacks, or as agreed</td></tr><tr><th>MOQ</th><td>1 × 20ft FCL</td></tr></table>
+<div class="row"><button class="btn solid" data-rfq="Coconut Shell Charcoal" data-kind="Quotation" data-id="Minta Penawaran">Request quote</button><button class="btn line" data-rfq="Coconut Shell Charcoal" data-kind="Sample and spec sheet" data-id="Minta Sampel &amp; Spec">Sample &amp; spec sheet</button></div></article><article class="prod" id="p-sl" data-cat="ind" data-name="Coconut Shell">
+<figure class="ph"><span  data-id="Foto menyusul">Photo coming soon</span><img src="images/tempurung.jpg" alt="Coconut Shell" loading="lazy" onerror="this.remove()"></figure>
+<div class="phead"><h3>Coconut Shell</h3><span class="hs">HS 1404.90</span></div>
+<p class="mut" data-id="Produsen arang, kerajinan">Charcoal producers, crafts</p>
+<table><tr><th>Material</th><td>Mature coconut shell</td></tr><tr><th>Form</th><td>Halves and pieces</td></tr><tr><th>Moisture</th><td>Confirmed per lot</td></tr><tr><th><span  data-id="Kemasan">Packing</span></th><td>Sacks, or as agreed</td></tr><tr><th>MOQ</th><td>1 × 20ft FCL</td></tr></table>
+<div class="row"><button class="btn solid" data-rfq="Coconut Shell" data-kind="Quotation" data-id="Minta Penawaran">Request quote</button><button class="btn line" data-rfq="Coconut Shell" data-kind="Sample and spec sheet" data-id="Minta Sampel &amp; Spec">Sample &amp; spec sheet</button></div></article><article class="prod" id="p-oil" data-cat="food" data-name="Virgin Coconut Oil & Coconut Oil">
+<figure class="ph"><span  data-id="Foto menyusul">Photo coming soon</span><img src="images/minyak.jpg" alt="Virgin Coconut Oil & Coconut Oil" loading="lazy" onerror="this.remove()"></figure>
+<div class="phead"><h3>Virgin Coconut Oil & Coconut Oil</h3><span class="hs">HS 1513.11 / 1513.19</span></div>
+<p class="mut" data-id="Kosmetik dan makanan">Cosmetics and food</p>
+<table><tr><th>Types</th><td>VCO and coconut cooking oil</td></tr><tr><th>Lab values</th><td>Confirmed by COA</td></tr><tr><th><span  data-id="Kemasan">Packing</span></th><td>Bottles; bulk packing on request</td></tr><tr><th>MOQ</th><td>On request</td></tr></table>
+<div class="row"><button class="btn solid" data-rfq="Virgin Coconut Oil & Coconut Oil" data-kind="Quotation" data-id="Minta Penawaran">Request quote</button><button class="btn line" data-rfq="Virgin Coconut Oil & Coconut Oil" data-kind="Sample and spec sheet" data-id="Minta Sampel &amp; Spec">Sample &amp; spec sheet</button></div></article><article class="prod" id="p-yc" data-cat="food" data-name="Young Coconut">
+<figure class="ph"><span  data-id="Foto menyusul">Photo coming soon</span><img src="images/kelapa-muda.jpg" alt="Young Coconut" loading="lazy" onerror="this.remove()"></figure>
+<div class="phead"><h3>Young Coconut</h3><span class="hs">HS 0801.19</span></div>
+<p class="mut" data-id="Importir buah segar">Fresh fruit importers</p>
+<table><tr><th>Type</th><td>Fresh green young coconut</td></tr><tr><th>Size and weight</th><td>Agreed per order</td></tr><tr><th><span  data-id="Kemasan">Packing</span></th><td>As agreed</td></tr><tr><th>MOQ</th><td>On request</td></tr></table>
+<div class="row"><button class="btn solid" data-rfq="Young Coconut" data-kind="Quotation" data-id="Minta Penawaran">Request quote</button><button class="btn line" data-rfq="Young Coconut" data-kind="Sample and spec sheet" data-id="Minta Sampel &amp; Spec">Sample &amp; spec sheet</button></div></article><article class="prod" id="p-dc" data-cat="food" data-name="Desiccated Coconut">
+<figure class="ph"><span  data-id="Foto menyusul">Photo coming soon</span><img src="images/desiccated.jpg" alt="Desiccated Coconut" loading="lazy" onerror="this.remove()"></figure>
+<div class="phead"><h3>Desiccated Coconut</h3><span class="hs">HS 0801.11</span></div>
+<p class="mut" data-id="Bakery, permen, industri makanan">Bakery, confectionery, food processing</p>
+<table><tr><th>Grade</th><td>High fat 65%+ / low fat</td></tr><tr><th>Cut</th><td>Fine, medium</td></tr><tr><th>Moisture</th><td>Max 3%</td></tr><tr><th>Microbiology</th><td>E. coli & Salmonella negative</td></tr><tr><th><span  data-id="Kemasan">Packing</span></th><td>25 / 50 kg kraft paper bag, PE liner</td></tr><tr><th>MOQ</th><td>1 × 20ft FCL (±12–13 MT)</td></tr></table>
+<div class="row"><button class="btn solid" data-rfq="Desiccated Coconut" data-kind="Quotation" data-id="Minta Penawaran">Request quote</button><button class="btn line" data-rfq="Desiccated Coconut" data-kind="Sample and spec sheet" data-id="Minta Sampel &amp; Spec">Sample &amp; spec sheet</button></div></article><article class="prod" id="p-br" data-cat="ind" data-name="Coconut Shell Charcoal Briquettes">
+<figure class="ph"><span  data-id="Foto menyusul">Photo coming soon</span><img src="images/briket.jpg" alt="Coconut Shell Charcoal Briquettes" loading="lazy" onerror="this.remove()"></figure>
+<div class="phead"><h3>Coconut Shell Charcoal Briquettes</h3><span class="hs">HS 4402.20</span></div>
+<p class="mut" data-id="Pasar shisha dan BBQ">Shisha and BBQ markets</p>
+<table><tr><th>Ash</th><td>1.8–2.5%, white ash</td></tr><tr><th>Calorific value</th><td>&gt;7,200 kcal/kg</td></tr><tr><th>Burn time</th><td>2+ hours</td></tr><tr><th>Odour</th><td>Odourless</td></tr><tr><th><span  data-id="Kemasan">Packing</span></th><td>Inner plastic, 1 kg / 10 kg master box, OEM</td></tr><tr><th>MOQ</th><td>1 × 20ft FCL (±18 MT)</td></tr></table>
+<div class="row"><button class="btn solid" data-rfq="Coconut Shell Charcoal Briquettes" data-kind="Quotation" data-id="Minta Penawaran">Request quote</button><button class="btn line" data-rfq="Coconut Shell Charcoal Briquettes" data-kind="Sample and spec sheet" data-id="Minta Sampel &amp; Spec">Sample &amp; spec sheet</button></div></article><article class="prod" id="p-cp" data-cat="hort" data-name="Cocopeat & Cocofiber">
+<figure class="ph"><span  data-id="Foto menyusul">Photo coming soon</span><img src="images/cocopeat.jpg" alt="Cocopeat & Cocofiber" loading="lazy" onerror="this.remove()"></figure>
+<div class="phead"><h3>Cocopeat & Cocofiber</h3><span class="hs">HS 5305.00</span></div>
+<p class="mut" data-id="Hortikultura, hidroponik, matras, otomotif">Horticulture, hydroponics, mattress, automotive</p>
+<table><tr><th>EC</th><td>Low &lt;0.5 mS/cm, or high</td></tr><tr><th>pH</th><td>5.5–6.5</td></tr><tr><th>Compression</th><td>5:1 (5 kg blocks)</td></tr><tr><th>Moisture</th><td>&lt;15%</td></tr><tr><th><span  data-id="Kemasan">Packing</span></th><td>5 kg blocks, or 100–120 kg fiber bales</td></tr><tr><th>MOQ</th><td>On request</td></tr></table>
+<div class="row"><button class="btn solid" data-rfq="Cocopeat & Cocofiber" data-kind="Quotation" data-id="Minta Penawaran">Request quote</button><button class="btn line" data-rfq="Cocopeat & Cocofiber" data-kind="Sample and spec sheet" data-id="Minta Sampel &amp; Spec">Sample &amp; spec sheet</button></div></article></div></div></section>
+<section id="about" class=""><div class="wrap"><h2  data-id="Mengapa Borneva">Why Borneva</h2><p class=lead data-id="Borneva berarti Borneo Value. Kami menghubungkan petani kelapa Kalimantan Barat dengan pembeli dunia melalui rantai pasok yang tertelusur dan kemitraan jangka panjang.">Borneva stands for Borneo Value. We connect West Kalimantan coconut growers with buyers worldwide, with a traceable supply chain and long-term farming partnerships.</p><div class="grid4"><div><h3  data-id="Asal khatulistiwa">Equatorial origin</h3><p  data-id="Kelapa dari lahan pesisir Kalimantan Barat, tepat di garis khatulistiwa.">Coconuts from the coastal lands of West Kalimantan, on the equator.</p></div><div><h3  data-id="Pasokan langsung">Direct sourcing</h3><p  data-id="Kemitraan dengan petani dan koperasi di Kubu Raya, Mempawah, dan Sambas.">Partnerships with farmers and cooperatives in Kubu Raya, Mempawah and Sambas.</p></div><div><h3  data-id="Kemasan fleksibel">Flexible packaging</h3><p  data-id="Curah, OEM, dan private label sesuai kebutuhan.">Bulk, OEM and private label to your requirement.</p></div><div><h3  data-id="Dokumen ekspor">Export documents</h3><p  data-id="COO, phytosanitary, fumigasi, health certificate, dan Bill of Lading.">COO, phytosanitary, fumigation, health certificate and Bill of Lading.</p></div></div></div></section>
+<section id="quality" class="tint"><div class="wrap"><h2  data-id="Mutu dan kepatuhan">Quality and compliance</h2><p class=lead data-id="Dokumen yang menyertai pesanan Anda.">The documents that travel with your order.</p><div class="grid4"><div><h3  data-id="Per batch">Per batch</h3><p  data-id="Certificate of Analysis (COA) dan MSDS.">Certificate of Analysis (COA) and MSDS.</p></div><div><h3  data-id="Per pengiriman">Per shipment</h3><p  data-id="Phytosanitary, fumigasi, dan Certificate of Origin.">Phytosanitary, fumigation and Certificate of Origin.</p></div><div><h3  data-id="Sertifikasi perusahaan">Company certifications</h3><p  data-id="Halal, HACCP, ISO, dan Organic: tanyakan status terkini kepada kami.">Halal, HACCP, ISO and Organic: ask us for the current status.</p></div><div><h3  data-id="Alur QC">QC flow</h3><p  data-id="Sortir bahan baku, kontrol proses, uji lab, cek sebelum muat.">Raw material sorting, process control, lab test, pre-loading check.</p></div></div></div></section>
+<section id="how" class=""><div class="wrap"><h2  data-id="Alur pemesanan">How we work</h2><p class=lead data-id="Dari pesan pertama hingga kargo tiba di pelabuhan Anda.">From first message to cargo at your port.</p><div class="steps"><div><h3  data-id="Permintaan">Inquiry</h3><p  data-id="Produk, volume, dan pelabuhan tujuan.">Product, volume and destination port.</p></div><div><h3  data-id="Sampel">Sample</h3><p  data-id="Kami kirim sampel untuk uji lab Anda.">We send samples for your lab test.</p></div><div><h3  data-id="Kontrak">Contract</h3><p  data-id="Proforma Invoice, T/T atau L/C, produksi.">Proforma Invoice, T/T or L/C, production.</p></div><div><h3  data-id="Inspeksi">Inspection</h3><p  data-id="Opsi inspeksi Sucofindo atau SGS, lalu pemuatan.">Optional Sucofindo or SGS check, then loading.</p></div><div><h3  data-id="Pengiriman">Shipment</h3><p  data-id="Dokumen asli dan pemantauan kargo.">Original documents and cargo tracking.</p></div></div></div></section>
+<section id="logistics" class="dark"><div class="wrap"><h2  data-id="Ekspor dan logistik">Export and logistics</h2><p class=lead data-id="Ketentuan dan opsi pemuatan.">Terms and loading options.</p><div class="grid3"><div><h3  data-id="Incoterms">Incoterms</h3><p  data-id="FOB Pontianak / Kijing / Jakarta / Surabaya, CFR (CNF), dan CIF.">FOB Pontianak / Kijing / Jakarta / Surabaya, CFR (CNF) and CIF.</p></div><div><h3  data-id="Pelabuhan">Ports</h3><p  data-id="Dwikora Pontianak dan Terminal Kijing. Rute dikonfirmasi per pesanan.">Dwikora Pontianak and Kijing international port. Routing is confirmed per order.</p></div><div><h3  data-id="Kontainer">Containers</h3><p  data-id="FCL 20ft dan 40ft HC, reefer untuk kelapa segar bila perlu.">20ft and 40ft HC full container loads, with reefer for fresh coconut if needed.</p></div></div></div></section>
+<section id="insights" class=""><div class="wrap"><h2  data-id="Berita">Insights</h2><p class=lead data-id="Catatan pasar yang sedang kami siapkan.">Market notes we are preparing.</p><div class="grid3 news"><div><h3  data-id="Segera">Coming soon</h3><p  data-id="Tren pasar kelapa global">Global coconut market outlook</p></div><div><h3  data-id="Segera">Coming soon</h3><p  data-id="Laporan panen Kalimantan Barat">West Kalimantan harvest report</p></div><div><h3  data-id="Segera">Coming soon</h3><p  data-id="Panduan impor komoditas Indonesia">Guide to importing from Indonesia</p></div></div></div></section>
+<section id="rfq" class="tint"><div class="wrap"><h2  data-id="Minta penawaran">Request for quotation</h2><p class=lead data-id="Isi kebutuhan Anda. Kami susun menjadi pesan siap kirim lewat email atau WhatsApp.">Fill in your requirement. We turn it into a ready message you can send by email or WhatsApp.</p><form id="f">
+<label><span  data-id="Nama perusahaan">Company name</span><input id="co" required></label><label><span  data-id="Negara">Country</span><input id="cn" required></label>
+<label><span  data-id="Email bisnis">Business email</span><input id="em" type="email" required></label><label><span  data-id="Jenis permintaan">Request type</span><select id="kind"><option>Quotation</option><option>Sample and spec sheet</option><option>Product catalogue</option></select></label>
+<label class="full"><span  data-id="Produk (boleh lebih dari satu)">Products (select one or more)</span><select id="pr" multiple size="5"><option>Coconut Shell Charcoal</option><option>Coconut Shell</option><option>Virgin Coconut Oil & Coconut Oil</option><option>Young Coconut</option><option>Desiccated Coconut</option><option>Coconut Shell Charcoal Briquettes</option><option>Cocopeat & Cocofiber</option></select></label>
+<label><span  data-id="Jumlah (MT atau kontainer)">Quantity (MT or containers)</span><input id="qt" placeholder="1 x 20ft FCL"></label><label>Incoterms<select id="ic"><option>FOB Pontianak</option><option>FOB Kijing</option><option>FOB Jakarta</option><option>FOB Surabaya</option><option>CIF</option><option>CFR (CNF)</option></select></label>
+<label><span  data-id="Pelabuhan tujuan">Destination port</span><input id="dp"></label><label><span  data-id="Target pengiriman">Target delivery</span><input id="td" type="month"></label>
+<div class="full"><button class="btn solid" data-id="Buat pesan permintaan">Prepare my request</button></div></form>
+<div id="out" hidden aria-live="polite"><h3  data-id="Pesan sudah siap, tetapi belum terkirim.">Your message is ready. It has not been sent yet.</h3><pre id="msg"></pre><div class="row"><button class="btn solid" id="copy" data-id="Salin pesan">Copy message</button><a class="btn line" id="mail">Email info@borneva.id</a><a class="btn line" id="wa" target="_blank" rel="noopener" hidden>WhatsApp</a></div></div></div></section>
+</main>
+<footer><div class="wrap"><img class="flogo" src="images/logo.png" alt="Borneva, Borneo Agro Export Indonesia"><p><strong>Borneva</strong> · Pontianak, West Kalimantan, Indonesia</p><p>info@borneva.id · borneva.id</p></div></footer>
+<a class="btn float" id="float" href="#rfq" data-id="Hubungi kami">Chat with us</a><script>
+// ISI DI SINI: nomor WhatsApp Business format internasional tanpa +, contoh 62812xxxxxxx
+const WA_NUMBER="";
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+let lang="en";
+const PARTS={husk:["Husk","Sabut","Becomes cocofiber and cocopeat.","Diolah menjadi cocofiber dan cocopeat.","p-cp"],
+shell:["Shell","Tempurung","Becomes charcoal briquettes.","Diolah menjadi briket arang.","p-ch"],
+meat:["Meat","Daging","Becomes desiccated coconut and coconut oil.","Diolah menjadi kelapa parut kering dan minyak kelapa.","p-dc"],
+water:["Young coconut","Kelapa muda","Shipped fresh and whole.","Dikirim segar dan utuh.","p-yc"]};
+let part="husk";
+function drawPart(){const i=lang==="en"?0:1,p=PARTS[part];
+$("#parts").innerHTML=Object.entries(PARTS).map(([k,v])=>`<button type="button" data-k="${k}" aria-pressed="${k===part}">${v[i]}</button>`).join("");
+$("#partinfo").innerHTML=`<h3>${p[i]}</h3><p>${p[2+i]}</p><a href="#${p[4]}">${i?"Lihat spesifikasi":"See specifications"}</a>`;}
+$("#parts").onclick=e=>{const k=e.target.dataset.k;if(k){part=k;drawPart();$(`#parts [data-k="${k}"]`).focus()}};
+$$(".nut [data-part]").forEach(el=>el.onclick=()=>{part=el.dataset.part;drawPart()});
+$("#lang").onclick=()=>{lang=lang==="en"?"id":"en";document.documentElement.lang=lang;
+$$("[data-id]").forEach(el=>{el.dataset.en??=el.textContent;el.textContent=lang==="id"?el.dataset.id:el.dataset.en});
+$("#lang").textContent=lang==="en"?"ID":"EN";drawPart()};
+$$("[data-f]").forEach(b=>b.onclick=()=>{$$("[data-f]").forEach(x=>x.setAttribute("aria-pressed",x===b));
+$$(".prod").forEach(p=>p.hidden=b.dataset.f!=="all"&&p.dataset.cat!==b.dataset.f)});
+$$("[data-rfq]").forEach(b=>b.onclick=()=>{$("#kind").value=b.dataset.kind;
+[...$("#pr").options].forEach(o=>o.selected=o.value===b.dataset.rfq);$("#rfq").scrollIntoView();$("#co").focus({preventScroll:true})});
+$("#f").onsubmit=e=>{e.preventDefault();const v=id=>$("#"+id).value||"-";
+const m=`Hello Borneva,\n\nRequest: ${v("kind")}\nCompany: ${v("co")} (${v("cn")})\nEmail: ${v("em")}\nProducts: ${[...$("#pr").selectedOptions].map(o=>o.value).join(", ")||"-"}\nQuantity: ${v("qt")}\nIncoterms: ${v("ic")}\nDestination port: ${v("dp")}\nTarget delivery: ${v("td")}`;
+$("#msg").textContent=m;$("#mail").href=`mailto:info@borneva.id?subject=${encodeURIComponent("RFQ - "+v("co"))}&body=${encodeURIComponent(m)}`;
+if(WA_NUMBER){$("#wa").hidden=false;$("#wa").href=`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(m)}`}
+$("#out").hidden=false;$("#out").scrollIntoView({block:"nearest"})};
+$("#copy").onclick=()=>{const sel=()=>getSelection().selectAllChildren($("#msg"));
+navigator.clipboard?.writeText($("#msg").textContent).then(()=>$("#copy").textContent=lang==="en"?"Copied":"Tersalin",sel)??sel()};
+if(WA_NUMBER){const f=$("#float");f.target="_blank";f.href=`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent("Hello Borneva, I am interested in your coconut products.")}`}
+drawPart();
+</script></body></html>
